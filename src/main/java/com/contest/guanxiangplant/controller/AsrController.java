@@ -20,7 +20,7 @@ public class AsrController {
 
     private static final String TMP_DIR = "/tmp/asr/";
     private static final String TOKEN_URL = "https://aip.baidubce.com/oauth/2.0/token";
-    private static final String ASR_URL = "http://vop.baidu.com/server_api";
+    private static final String ASR_URL = "https://vop.baidu.com/server_api";
 
     // 百度 ASR 凭证（与 TTS 共用同一套百度账号）
     private static final String API_KEY = "7ALHm9GUVnnGxwKTkashcaZc";
